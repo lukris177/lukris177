@@ -1,6 +1,6 @@
 # Hei, jeg er Lukas 👋
 
-Jeg bygger webapper for norske bedrifter og privatpersoner.
+Jeg lager mine egne webprodukter, fra idé til lansering.
 
 ### Prosjekter
 
